@@ -1,0 +1,46 @@
+:root[data-theme="ifrn"] {
+    /* --- Metadados do tema (vêm do DaisyUI, não são CSS puros) --- */
+    /* default: false;        -> este tema não é o default da aplicação */
+    /* prefersdark: false;    -> tema não é marcado como "dark" internamente */
+    /* color-scheme: "ifrn";  -> identificador do tema dentro do ecossistema DaisyUI */
+
+    /* --- Cores de base (fundos e textos genéricos) --- */
+
+        /* --- Metadados do tema (vêm do DaisyUI, não são CSS puros) --- */
+        /* default: false;        -> este tema não é o default da aplicação */
+        /* prefersdark: false;    -> tema não é marcado como "dark" internamente */
+        /* color-scheme: "ifrn";  -> identificador do tema dentro do ecossistema DaisyUI */
+   
+        /* --- Cores de base (fundos e textos genéricos) --- */
+   
+--color-base-100: oklch(98% 0.001 106.423);
+--color-base-200: oklch(98% 0.002 247.839);
+--color-base-300: oklch(98% 0.003 247.858);
+--color-base-content: oklch(21% 0.006 285.885);
+--color-primary: oklch(63% 0.237 25.331);
+--color-primary-content: oklch(98% 0.022 95.277);
+--color-secondary: oklch(0% 0 0);
+
+--color-secondary-content: oklch(100% 0 0);
+--color-accent: oklch(58% 0.253 17.585);
+--color-accent-content: oklch(96% 0.015 12.422);
+--color-neutral: oklch(27% 0.006 286.033);
+--color-neutral-content: oklch(98% 0 0);
+--color-info: oklch(50% 0.118 165.612);
+--color-info-content: oklch(12% 0.042 264.695);
+--color-success: oklch(43% 0.095 166.913);
+--color-success-content: oklch(98% 0.014 180.72);
+--color-warning: oklch(58% 0.253 17.585);
+--color-warning-content: oklch(98% 0.016 73.684);
+--color-error: oklch(58% 0.253 17.585);
+--color-error-content: oklch(12% 0.042 264.695);
+--radius-selector: 1rem;
+--radius-field: 1rem;
+--radius-box: 0.25rem;
+--size-selector: 0.25rem;
+--size-field: 0.25rem;
+--border: 1px;
+--depth: 0;
+--noise: 1;
+}
+
